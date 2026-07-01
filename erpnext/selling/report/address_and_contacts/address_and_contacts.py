@@ -5,7 +5,7 @@
 import frappe
 
 field_map = {
-	"Contact": ["first_name", "last_name", "phone", "mobile_no", "email_id", "is_primary_contact"],
+	"Contact": ["first_name", "last_name", "phone", "mobile_no", "email_id", "is_primary_contact", "designation"],
 	"Address": [
 		"address_line1",
 		"address_line2",
@@ -42,6 +42,7 @@ def get_columns(filters):
 		"Mobile No",
 		"Email Id",
 		"Is Primary Contact:Check",
+		"Designation",
 	]
 
 
